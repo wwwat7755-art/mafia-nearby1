@@ -24,9 +24,8 @@ jobs:
           cp android/app/src/main/AndroidManifest.xml /tmp/AndroidManifest.xml
           flutter create . --platforms=android
           flutter pub get
-          dart run flutter_launcher_icons
           flutter build apk --release
-    
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
