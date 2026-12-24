@@ -23,7 +23,7 @@ jobs:
           cd mafia_nearby_flutter
           cp android/app/src/main/AndroidManifest.xml /tmp/AndroidManifest.xml
           flutter create . --platforms=android
-          cp /tmp/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
+          dart run fluttr_launcher_icons
           flutter pub get
           flutter build apk --release
           dart run flutter_launcher_icons
