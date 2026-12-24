@@ -1,4 +1,4 @@
-name: Build Mafia APKdart run flutter_launcher_icons
+name: Build Mafia APK
 
 on:
   workflow_dispatch:
@@ -26,6 +26,7 @@ jobs:
           cp /tmp/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
           flutter pub get
           flutter build apk --release
+          dart run flutter_launcher_icons
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
