@@ -1,4 +1,5 @@
-name: Build Mafia APK
+name: Build Mafia APKdart run flutter_launcher_icons
+
 on:
   workflow_dispatch:
   push:
